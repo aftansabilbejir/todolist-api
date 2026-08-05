@@ -1,0 +1,31 @@
+$kind: http-request
+name: New Request todo
+description: ""
+url: http://127.0.0.1:8000/api/activity-logs
+method: GET
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\" : \"tes\",\r
+
+    \    \"priority\" : \"penting\",\r
+
+    \    \"scheduled_date\" : \"2026-08-17\",\r
+
+    \    \"deadline\" : \"2026-08-20\",\r
+
+    \    \"done\" : false,\r
+
+    \    \"category_ids\" : [1]\r
+
+    \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 22|sAFxtiJyzY05frBqj8oYebLIYQO5s7untK3xZ8ZJ300080b2
+order: 3728600009342603

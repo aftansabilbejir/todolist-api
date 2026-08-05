@@ -1,0 +1,26 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/api/todos
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Projek php\",\r
+
+    \    \"priority\": \"penting\",\r
+
+    \    \"done\": false,\r
+
+    \    \"scheduled_date\": \"2026-08-04\",\r
+
+    \    \"deadline\": \"2026-08-05 T23:59:00\",\r
+
+    \    \"category_ids\": [1]\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 28|JApMgU8BKn4SdGXLYh5Jv3RuI4UVUjaGEmEZWRXTf00783c7
+order: 1784701676992

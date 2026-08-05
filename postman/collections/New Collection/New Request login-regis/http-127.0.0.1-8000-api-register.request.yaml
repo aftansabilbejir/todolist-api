@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/register
+description: login/regis
+url: http://127.0.0.1:8000/api/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\" : \"sabil@gmail.com\",\r
+
+    \    \"password\" : \"777777\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 18|nVnbSclQWCPNIa97LJFVPfzqynO2m1pDJUCoxa9Kc4d1caa9
+order: 1784797317602

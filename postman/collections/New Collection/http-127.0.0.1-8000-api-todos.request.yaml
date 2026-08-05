@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/todos
+description: ""
+url: http://127.0.0.1:8000/api/todos?true=application/json
+method: POST
+queryParams:
+  - key: "true"
+    value: application/json
+    disabled: false
+    description: ""
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: 27|IEm8IDmNErKXoLsVfeNFm5kgoBitY3fPbd4Db5A53d02c342
+order: 3769133445792501
